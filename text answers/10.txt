@@ -1,0 +1,133 @@
+сборка и запуск
+#1 [internal] load local bake definitions
+#1 reading from stdin 484B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 245B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm
+#3 DONE 1.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 94B done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.13-slim-bookworm@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72
+#6 resolve docker.io/library/python:3.13-slim-bookworm@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [3/5] COPY app/requirements.txt .
+#9 CACHED
+
+#10 [5/5] COPY app/app.py .
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:edf0dc2c66333591728836843841e39028b28ea51497b3142f7c0b55adf80697 done
+#11 exporting config sha256:06ba58c88d583b621e64b2e6d21605986cf156020267336d0b823c8bd1bb7312 done
+#11 exporting attestation manifest sha256:6a1be0eea4ca8abeac4e355714ba7864339632ed6288bfc41720f2a7e1fdeffb done
+#11 exporting manifest list sha256:1a24c2add3e7a53c85dcab49a9c1228e84310026856282b576e593d50340c145 done
+#11 naming to docker.io/library/test_45391-app:latest done
+#11 unpacking to docker.io/library/test_45391-app:latest done
+#11 DONE 0.1s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+{"status": "ready", "storage": "redis"}{"status": "ready", "storage": "redis"}проверка начального счётчика
+{"greeting": "Hello, Docker!", "count": 0, "hostname": "8132109e291a", "storage": "redis"}
+три увеличения
+{"greeting": "Hello, Docker!", "count": 1, "hostname": "8132109e291a", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 2, "hostname": "8132109e291a", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 3, "hostname": "8132109e291a", "storage": "redis"}
+пересоздание приложения
+{"status": "ready", "storage": "redis"}{"greeting": "Hello, Docker!", "count": 3, "hostname": "a94121144d35", "storage": "redis"}
+остановка redis
+HTTP/1.0 200 OK
+HTTP/1.0 503 Service Unavailable
+HTTP/1.0 503 Service Unavailable
+запуск redis
+{"status": "ready", "storage": "redis"}{"greeting": "Hello, Docker!", "count": 3, "hostname": "a94121144d35", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 4, "hostname": "a94121144d35", "storage": "redis"}
+резервная копия
+удаление тестового проекта
+все проверки пройдены
+
+сборка и запуск
+#1 [internal] load local bake definitions
+#1 reading from stdin 484B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 245B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm
+#3 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 95B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 94B done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.13-slim-bookworm@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72
+#6 resolve docker.io/library/python:3.13-slim-bookworm@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY app/requirements.txt .
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [5/5] COPY app/app.py .
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:b5df4c223571d9d390ddf6fc8304aa09ad438a10e1ead6d4f6501669aae32170 done
+#11 exporting config sha256:6433374a9f1efb0ce1fe5bd56b7d29a5cb31e2b051f4f6222dd086ab2c516bf1 done
+#11 exporting attestation manifest sha256:7e19def3e74c586fb70189bdaf88b7af1ab2e59be0dbca8edea7fe0394dbc9e8 done
+#11 exporting manifest list sha256:d87fc813039afaf46efa83cd64e6a067c09c5cba9bf2e61591f39971af25db8b done
+#11 naming to docker.io/library/test_43930-app:latest done
+#11 unpacking to docker.io/library/test_43930-app:latest done
+#11 DONE 0.1s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+{"status": "ready", "storage": "redis"}{"status": "ready", "storage": "redis"}проверка начального счётчика
+{"greeting": "Hello, Docker!", "count": 0, "hostname": "d33491317eae", "storage": "redis"}
+три увеличения
+{"greeting": "Hello, Docker!", "count": 1, "hostname": "d33491317eae", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 2, "hostname": "d33491317eae", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 3, "hostname": "d33491317eae", "storage": "redis"}
+пересоздание приложения
+{"status": "ready", "storage": "redis"}{"greeting": "Hello, Docker!", "count": 3, "hostname": "84515d1ac0fc", "storage": "redis"}
+остановка redis
+HTTP/1.0 200 OK
+HTTP/1.0 503 Service Unavailable
+HTTP/1.0 503 Service Unavailable
+запуск redis
+{"status": "ready", "storage": "redis"}{"greeting": "Hello, Docker!", "count": 3, "hostname": "84515d1ac0fc", "storage": "redis"}
+{"greeting": "Hello, Docker!", "count": 4, "hostname": "84515d1ac0fc", "storage": "redis"}
+резервная копия
+удаление тестового проекта
+все проверки пройдены

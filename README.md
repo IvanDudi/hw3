@@ -1,3 +1,5 @@
-## Шаблон для третьего ДЗ по ИПР
-
-Условие дз доступно по [ссылке](https://github.com/Nikfilk2030/missing_semester_hse_cs/blob/main/2026/amcs/year_1/hw_3/README.md)
+- `text answers/4.txt` — логи из номера на 4б
+- `text answers/8.txt` — команды и их результаты из номера на 8б
+- `scripts/check.sh` — скрипт для номера на 10б
+- `text answers/10.txt` — 2 успешных запуска скрипта
+- `redis-backup.tar` — резервная копия redis из номера на 10б

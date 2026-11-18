@@ -1,0 +1,30 @@
+curl -X POST http://127.0.0.1:8080/increment
+curl -X POST http://127.0.0.1:8080/increment
+curl -X POST http://127.0.0.1:8080/increment
+
+{"greeting": "Привет из Docker Compose!", "count": 3, "hostname": "07741ed15516", "storage": "redis"}
+
+sudo docker compose down
+sudo docker compose up -d
+
+curl http://127.0.0.1:8080/
+{"greeting": "Привет из Docker Compose!", "count": 3, "hostname": "a373066c89a9", "storage": "redis"}
+
+sudo docker compose stop redis
+
+curl -i http://127.0.0.1:8080/healthz
+200 OK
+
+curl -i http://127.0.0.1:8080/readyz
+503 Service Unavailable
+
+curl -i -X POST http://127.0.0.1:8080/increment
+503 Service Unavailable
+
+sudo docker compose start redis
+
+curl http://127.0.0.1:8080/
+{"greeting": "Привет из Docker Compose!", "count": 3, "hostname": "a373066c89a9", "storage": "redis"}
+
+curl -X POST http://127.0.0.1:8080/increment
+{"greeting": "Привет из Docker Compose!", "count": 4, "hostname": "a373066c89a9", "storage": "redis"}
